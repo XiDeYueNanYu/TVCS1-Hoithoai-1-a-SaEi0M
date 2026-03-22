@@ -1,0 +1,20 @@
+B1-a
+1:
+Mary: Chào anh. Tôi là Mary.
+Tom : Chào chị. Tôi là Tom.
+2:
+Anna: Chào chị. Em là Anna.
+Chị Liên: Chào em. Chị là Liên.
+3:
+Linda : Chào ông ạ. Cháu là Linda.
+Ông Lê : Chào cháu. Ông là Lê.
+4:
+Lân : Chào bà ạ. Cháu là Lân.
+Bà Sa : Chào cháu. Bà là Sa.
+5:
+An : Chào bạn. Tôi là An.
+Hoa: Chào An. Tôi là Hoa.
+6:
+Ly: Chào các bạn. Tôi là Ly.
+Các bạn : Chào Ly. Chúng tôi là
+Mary, David, Bell và Tú.
